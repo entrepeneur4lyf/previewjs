@@ -23,7 +23,7 @@
   "dependencies": {
     "@previewjs/serializable-values": "^9.0.6",
     "@previewjs/type-analyzer": "^10.1.5",
-    "axios": "^1.7.9"
+    "axios": "^1.12.0"
   },
   "devDependencies": {
     "typescript": "^5.7.2",
