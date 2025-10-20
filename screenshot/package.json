@@ -30,7 +30,7 @@
     "@previewjs/core": "^30.2.0",
     "@previewjs/plugin-react": "^17.1.0",
     "globby": "^14.0.2",
-    "playwright": "^1.49.1"
+    "playwright": "^1.55.1"
   },
   "devDependencies": {
     "@types/node": "^20.17.10",
